@@ -1,0 +1,8 @@
+# Ignore local-only artifacts when building the merchant Expo app.
+.git/
+.env
+node_modules/
+.expo/
+.cache/
+*.log
+
